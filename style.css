@@ -1,0 +1,35 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+
+.logo{
+  width:100px;
+  height:100px;
+}
+
+.card-img-top{
+  width:100%;
+  height:150px;
+  object-fit:contain;
+}
+
+.cart-images{
+  width:50px;
+  height:50px;
+}
+
+.profile-img{
+  height:100%;
+  width:100%;
+
+}
+
+.edit_images{
+  width:100px;
+  height:100px;
+}
+
+
